@@ -85,7 +85,7 @@ async def main():
     bot.loop.create_task(watchdog_task())
     bot.loop.create_task(web_server())
     
-    print("🐶 Watchdog Cloud Par Jag Raha Hai...")
+    print("🐶🐶 Watchdog Cloud Par Jag Raha Hai...")
     
     try: 
         await bot.send_message(OWNER_ID, "🐶 Watchdog system ON! Main nigrani rakh raha hu...")
